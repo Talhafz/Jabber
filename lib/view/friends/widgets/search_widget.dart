@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:chat/view/friends/bloc/friends_bloc.dart';
-import 'package:chat/view/utils/device_config.dart';
+import 'package:jabber/view/friends/bloc/friends_bloc.dart';
+import 'package:jabber/view/utils/device_config.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_keyboard_visibility/flutter_keyboard_visibility.dart';

@@ -1,7 +1,7 @@
-import 'package:chat/models/user.dart';
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
-import 'package:chat/view/widgets/avatar_icon.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
+import 'package:jabber/view/widgets/avatar_icon.dart';
 import 'package:flutter/material.dart';
 
 class MessageItem extends StatelessWidget {

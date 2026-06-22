@@ -1,5 +1,5 @@
-import 'package:chat/view/utils/device_config.dart';
-import 'package:chat/view/widgets/button_widget.dart';
+import 'package:jabber/view/utils/device_config.dart';
+import 'package:jabber/view/widgets/button_widget.dart';
 import 'package:flutter/material.dart';
 
 class TryAgain extends StatelessWidget {

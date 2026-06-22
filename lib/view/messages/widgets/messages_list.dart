@@ -1,13 +1,13 @@
-import 'package:chat/models/message.dart';
-import 'package:chat/models/user.dart';
-import 'package:chat/utils/functions.dart';
-import 'package:chat/view/messages/bloc/messages_bloc.dart';
-import 'package:chat/view/messages/widgets/message_input.dart';
-import 'package:chat/view/messages/widgets/message_item.dart';
-import 'package:chat/view/messages/widgets/send_icon.dart';
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
-import 'package:chat/view/widgets/progress_indicator.dart';
+import 'package:jabber/models/message.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/utils/functions.dart';
+import 'package:jabber/view/messages/bloc/messages_bloc.dart';
+import 'package:jabber/view/messages/widgets/message_input.dart';
+import 'package:jabber/view/messages/widgets/message_item.dart';
+import 'package:jabber/view/messages/widgets/send_icon.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
+import 'package:jabber/view/widgets/progress_indicator.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

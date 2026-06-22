@@ -1,8 +1,8 @@
 import 'dart:io';
 
-import 'package:chat/models/message.dart';
-import 'package:chat/models/user.dart';
-import 'package:chat/models/user_presentation.dart';
+import 'package:jabber/models/message.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/models/user_presentation.dart';
 import 'package:flutter/foundation.dart';
 
 abstract class StorageRepository {

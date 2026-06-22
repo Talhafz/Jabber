@@ -1,11 +1,11 @@
 import 'dart:async';
 
 import 'package:bloc/bloc.dart';
-import 'package:chat/models/user.dart';
-import 'package:chat/services/cloud_messaging_service/cloud_message_repository.dart';
-import 'package:chat/services/cloud_messaging_service/cloud_messaging_impl.dart';
-import 'package:chat/services/storage_service/storage_repository.dart';
-import 'package:chat/utils/failure.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/services/cloud_messaging_service/cloud_message_repository.dart';
+import 'package:jabber/services/cloud_messaging_service/cloud_messaging_impl.dart';
+import 'package:jabber/services/storage_service/storage_repository.dart';
+import 'package:jabber/utils/failure.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart';
 part 'notification_event.dart';

@@ -1,7 +1,7 @@
-import 'package:chat/service_locator.dart';
-import 'package:chat/view/notification/bloc/notification_bloc.dart';
-import 'package:chat/view/register/bloc/account_bloc.dart';
-import 'package:chat/view/utils/constants.dart';
+import 'package:jabber/service_locator.dart';
+import 'package:jabber/view/notification/bloc/notification_bloc.dart';
+import 'package:jabber/view/register/bloc/account_bloc.dart';
+import 'package:jabber/view/utils/constants.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

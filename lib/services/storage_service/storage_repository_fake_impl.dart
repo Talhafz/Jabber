@@ -1,9 +1,9 @@
 import 'dart:io';
 
-import 'package:chat/models/user.dart';
-import 'package:chat/models/message.dart';
-import 'package:chat/models/user_presentation.dart';
-import 'package:chat/services/storage_service/storage_repository.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/models/message.dart';
+import 'package:jabber/models/user_presentation.dart';
+import 'package:jabber/services/storage_service/storage_repository.dart';
 import 'package:flutter/foundation.dart';
 
 class StorageServiceFakeImpl implements StorageRepository {
@@ -18,7 +18,7 @@ class StorageServiceFakeImpl implements StorageRepository {
   Future<User> fetchProfileUser([String userId]) async {
     return User(
       userId: "4324324234",
-      name: 'Hosain Mohamed',
+      name: 'Talha Fiaz',
       email: 'shs442000@gmail.com',
       imageType: ImageType.assets,
       imgUrl: 'assets/images/avatar1.jpg',
@@ -48,7 +48,7 @@ class StorageServiceFakeImpl implements StorageRepository {
   static List<User> fakeUsers = [
     User(
       userId: "4324324234",
-      name: 'Hosain Mohamed',
+      name: 'Talha Fiaz',
       email: 'shs442000@gmail.com',
       imageType: ImageType.assets,
       imgUrl: 'assets/images/avatars/avatar4.png',
@@ -56,7 +56,7 @@ class StorageServiceFakeImpl implements StorageRepository {
     User(
       userId: "4324324234",
       name: 'Ahmed Nagy',
-      email: 'hosain.m.abdellatif@gmail.com',
+      email: 'talhabsit@gmail.com',
       imageType: ImageType.assets,
       imgUrl: 'assets/images/avatars/avatar2.png',
     ),
@@ -77,7 +77,7 @@ class StorageServiceFakeImpl implements StorageRepository {
     User(
       userId: "4324324234",
       name: 'Ahmed Nagy',
-      email: 'hosain.m.abdellatif@gmail.com',
+      email: 'talhabsit@gmail.com',
       imageType: ImageType.assets,
       imgUrl: 'assets/images/avatars/avatar2.png',
     ),

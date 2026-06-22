@@ -1,5 +1,5 @@
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
 import 'package:flutter/material.dart';
 
 
@@ -19,7 +19,7 @@ class DefaultTitle extends StatelessWidget {
         right: deviceData.screenWidth * 0.08,
       ),
       child: Text(
-        "Let's Chat \n with friends",
+        "Jabber \n with friends",
         style: kTitleTextStyle.copyWith(
           fontSize: deviceData.screenHeight * 0.028,
         ),

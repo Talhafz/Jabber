@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:bloc/bloc.dart';
-import 'package:chat/models/message.dart';
-import 'package:chat/models/user.dart';
-import 'package:chat/services/authentication_service/authentication_repository.dart';
-import 'package:chat/services/storage_service/storage_repository.dart';
-import 'package:chat/utils/failure.dart';
-import 'package:chat/utils/functions.dart';
+import 'package:jabber/models/message.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/services/authentication_service/authentication_repository.dart';
+import 'package:jabber/services/storage_service/storage_repository.dart';
+import 'package:jabber/utils/failure.dart';
+import 'package:jabber/utils/functions.dart';
 import 'package:equatable/equatable.dart';
 import 'package:meta/meta.dart';
 

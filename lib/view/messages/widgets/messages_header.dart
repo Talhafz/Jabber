@@ -1,12 +1,12 @@
-import 'package:chat/utils/functions.dart';
-import 'package:chat/view/widgets/popup_menu.dart';
-import 'package:chat/view/utils/constants.dart';
+import 'package:jabber/utils/functions.dart';
+import 'package:jabber/view/widgets/popup_menu.dart';
+import 'package:jabber/view/utils/constants.dart';
 import 'package:flutter/material.dart';
 
-import 'package:chat/models/user.dart';
-import 'package:chat/view/messages/widgets/back_icon.dart';
-import 'package:chat/view/utils/device_config.dart';
-import 'package:chat/view/widgets/avatar_icon.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/view/messages/widgets/back_icon.dart';
+import 'package:jabber/view/utils/device_config.dart';
+import 'package:jabber/view/widgets/avatar_icon.dart';
 
 class MessagesHeader extends StatelessWidget {
   final User friend;

@@ -1,6 +1,6 @@
-import 'package:chat/models/user.dart';
-import 'package:chat/utils/functions.dart';
-import 'package:chat/view/friends/widgets/choose_avatar_icon.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/utils/functions.dart';
+import 'package:jabber/view/friends/widgets/choose_avatar_icon.dart';
 import 'package:flutter/material.dart';
 
 typedef void OnAvatarSelected(String avatarPath);

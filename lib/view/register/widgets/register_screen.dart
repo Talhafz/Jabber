@@ -1,12 +1,12 @@
-import 'package:chat/utils/functions.dart';
-import 'package:chat/view/friends/widgets/friends_screen.dart';
-import 'package:chat/view/register/bloc/account_bloc.dart';
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
-import 'package:chat/view/widgets/default_title.dart';
-import 'package:chat/view/widgets/footer.dart';
-import 'package:chat/view/register/widgets/sign_in_form.dart';
-import 'package:chat/view/register/widgets/sign_up_form.dart';
+import 'package:jabber/utils/functions.dart';
+import 'package:jabber/view/friends/widgets/friends_screen.dart';
+import 'package:jabber/view/register/bloc/account_bloc.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
+import 'package:jabber/view/widgets/default_title.dart';
+import 'package:jabber/view/widgets/footer.dart';
+import 'package:jabber/view/register/widgets/sign_in_form.dart';
+import 'package:jabber/view/register/widgets/sign_up_form.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

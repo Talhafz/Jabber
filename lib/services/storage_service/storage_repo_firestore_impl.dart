@@ -1,10 +1,10 @@
 import 'dart:io';
 
-import 'package:chat/models/user.dart';
-import 'package:chat/models/message.dart';
-import 'package:chat/models/user_presentation.dart';
-import 'package:chat/services/storage_service/storage_repository.dart';
-import 'package:chat/utils/failure.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/models/message.dart';
+import 'package:jabber/models/user_presentation.dart';
+import 'package:jabber/services/storage_service/storage_repository.dart';
+import 'package:jabber/utils/failure.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/foundation.dart';

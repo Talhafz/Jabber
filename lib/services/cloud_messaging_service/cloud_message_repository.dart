@@ -1,4 +1,4 @@
-import 'package:chat/models/message.dart';
+import 'package:jabber/models/message.dart';
 
 abstract class CloudMessageRepository {
   Future<String> getToken();

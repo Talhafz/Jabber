@@ -1,15 +1,15 @@
-import 'package:chat/models/message.dart';
-import 'package:chat/models/user.dart';
-import 'package:chat/service_locator.dart';
-import 'package:chat/utils/failure.dart';
-import 'package:chat/view/messages/bloc/messages_bloc.dart';
-import 'package:chat/view/messages/widgets/messages_header.dart';
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
-import 'package:chat/view/widgets/footer.dart';
-import 'package:chat/view/messages/widgets/messages_list.dart';
-import 'package:chat/view/widgets/progress_indicator.dart';
-import 'package:chat/view/widgets/try_again_button.dart';
+import 'package:jabber/models/message.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/service_locator.dart';
+import 'package:jabber/utils/failure.dart';
+import 'package:jabber/view/messages/bloc/messages_bloc.dart';
+import 'package:jabber/view/messages/widgets/messages_header.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
+import 'package:jabber/view/widgets/footer.dart';
+import 'package:jabber/view/messages/widgets/messages_list.dart';
+import 'package:jabber/view/widgets/progress_indicator.dart';
+import 'package:jabber/view/widgets/try_again_button.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter/material.dart';
 

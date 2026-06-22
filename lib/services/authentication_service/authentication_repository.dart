@@ -1,6 +1,6 @@
-import 'package:chat/models/user.dart';
-import 'package:chat/service_locator.dart';
-import 'package:chat/services/storage_service/storage_repository.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/service_locator.dart';
+import 'package:jabber/services/storage_service/storage_repository.dart';
 import 'package:flutter/foundation.dart';
 
 abstract class AuthenticationRepository {

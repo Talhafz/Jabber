@@ -1,9 +1,9 @@
-import 'package:chat/view/friends/widgets/avatar_button.dart';
-import 'package:chat/view/friends/widgets/back_icon.dart';
-import 'package:chat/view/widgets/popup_menu.dart';
-import 'package:chat/view/friends/widgets/search_widget.dart';
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
+import 'package:jabber/view/friends/widgets/avatar_button.dart';
+import 'package:jabber/view/friends/widgets/back_icon.dart';
+import 'package:jabber/view/widgets/popup_menu.dart';
+import 'package:jabber/view/friends/widgets/search_widget.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
 import 'package:flutter/material.dart';
 
 class FriendsHeader extends StatelessWidget {

@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:page_transition/page_transition.dart';

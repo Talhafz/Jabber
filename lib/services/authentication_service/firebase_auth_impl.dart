@@ -1,8 +1,8 @@
 import 'dart:math';
-import 'package:chat/models/user.dart';
-import 'package:chat/services/authentication_service/authentication_repository.dart';
-import 'package:chat/utils/failure.dart';
-import 'package:chat/utils/functions.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/services/authentication_service/authentication_repository.dart';
+import 'package:jabber/utils/failure.dart';
+import 'package:jabber/utils/functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 class FirebaseAuthImpl extends AuthenticationRepository {

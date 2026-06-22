@@ -1,6 +1,6 @@
-import 'package:chat/models/user.dart';
-import 'package:chat/view/register/bloc/account_bloc.dart';
-import 'package:chat/view/widgets/avatar_icon.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/view/register/bloc/account_bloc.dart';
+import 'package:jabber/view/widgets/avatar_icon.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

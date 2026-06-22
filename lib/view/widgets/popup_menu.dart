@@ -1,6 +1,6 @@
-import 'package:chat/view/register/bloc/account_bloc.dart';
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
+import 'package:jabber/view/register/bloc/account_bloc.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

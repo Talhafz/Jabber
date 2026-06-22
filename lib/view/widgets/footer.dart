@@ -1,4 +1,4 @@
-import 'package:chat/view/utils/device_config.dart';
+import 'package:jabber/view/utils/device_config.dart';
 import 'package:flutter/material.dart';
 
 class WhiteFooter extends StatelessWidget {

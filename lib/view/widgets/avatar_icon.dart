@@ -1,7 +1,7 @@
 
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:chat/models/user.dart';
-import 'package:chat/view/utils/device_config.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/view/utils/device_config.dart';
 import 'package:flutter/material.dart';
 
 class AvatarIcon extends StatelessWidget {

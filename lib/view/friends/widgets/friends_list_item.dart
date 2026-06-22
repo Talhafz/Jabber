@@ -1,10 +1,10 @@
-import 'package:chat/models/user_presentation.dart';
-import 'package:chat/utils/functions.dart';
-import 'package:chat/view/friends/bloc/friends_bloc.dart';
-import 'package:chat/view/messages/widgets/messages_screen.dart';
-import 'package:chat/view/utils/constants.dart';
-import 'package:chat/view/utils/device_config.dart';
-import 'package:chat/view/widgets/avatar_icon.dart';
+import 'package:jabber/models/user_presentation.dart';
+import 'package:jabber/utils/functions.dart';
+import 'package:jabber/view/friends/bloc/friends_bloc.dart';
+import 'package:jabber/view/messages/widgets/messages_screen.dart';
+import 'package:jabber/view/utils/constants.dart';
+import 'package:jabber/view/utils/device_config.dart';
+import 'package:jabber/view/widgets/avatar_icon.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_keyboard_visibility/flutter_keyboard_visibility.dart';

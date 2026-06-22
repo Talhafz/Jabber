@@ -1,5 +1,5 @@
-import 'package:chat/services/cloud_messaging_service/cloud_message_repository.dart';
-import 'package:chat/utils/failure.dart';
+import 'package:jabber/services/cloud_messaging_service/cloud_message_repository.dart';
+import 'package:jabber/utils/failure.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 
 class CloudMessagingImpl implements CloudMessageRepository {

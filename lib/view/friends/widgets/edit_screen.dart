@@ -1,10 +1,10 @@
-import 'package:chat/models/user.dart';
-import 'package:chat/utils/failure.dart';
-import 'package:chat/utils/functions.dart';
-import 'package:chat/view/friends/widgets/edit_form_view.dart';
-import 'package:chat/view/register/bloc/account_bloc.dart';
-import 'package:chat/view/widgets/progress_indicator.dart';
-import 'package:chat/view/widgets/try_again_button.dart';
+import 'package:jabber/models/user.dart';
+import 'package:jabber/utils/failure.dart';
+import 'package:jabber/utils/functions.dart';
+import 'package:jabber/view/friends/widgets/edit_form_view.dart';
+import 'package:jabber/view/register/bloc/account_bloc.dart';
+import 'package:jabber/view/widgets/progress_indicator.dart';
+import 'package:jabber/view/widgets/try_again_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

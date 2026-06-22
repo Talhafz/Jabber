@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 
-import 'package:chat/models/user.dart';
+import 'package:jabber/models/user.dart';
 
 class UserPresentation extends User {
   final String lastMessage;
