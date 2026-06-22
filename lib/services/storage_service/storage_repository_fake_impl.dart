@@ -11,17 +11,16 @@ class StorageServiceFakeImpl implements StorageRepository {
   Stream<List<UserPresentation>> fetchFirstUsers(
       {String userId, int maxLength}) async* {
     await Future.delayed(Duration(seconds: 1));
-    //return fakeUsers;
   }
 
   @override
   Future<User> fetchProfileUser([String userId]) async {
     return User(
-      userId: "4324324234",
+      userId: "12345",
       name: 'Talha Fiaz',
-      email: 'shs442000@gmail.com',
+      email: 'talhabsit@gmail.com',
       imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatar1.jpg',
+      imgUrl: 'assets/images/avatars/avatar1.png',
     );
   }
 
@@ -39,75 +38,14 @@ class StorageServiceFakeImpl implements StorageRepository {
     yield fakeMessages;
   }
 
-  // Future<void> sendMessage(
-  //     String message, String userId, String friendId) async {
-  //   fakeMessages.add(Message(message: message, senderID: '0'));
-  // }
-
   List<Message> fakeMessages = [];
   static List<User> fakeUsers = [
     User(
-      userId: "4324324234",
+      userId: "1",
       name: 'Talha Fiaz',
-      email: 'shs442000@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar4.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Ahmed Nagy',
       email: 'talhabsit@gmail.com',
       imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar2.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Alaa Fathy',
-      email: 'shs442000@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar4.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Muhammad Nader',
-      email: 'shs442000@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar5.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Ahmed Nagy',
-      email: 'talhabsit@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar2.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Muhammad Nader',
-      email: 'shs442000@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar5.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Muhammad Nader',
-      email: 'shs442000@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar5.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Sara Adel',
-      email: 'shs442000@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar3.png',
-    ),
-    User(
-      userId: "4324324234",
-      name: 'Muhammad Nader',
-      email: 'shs442000@gmail.com',
-      imageType: ImageType.assets,
-      imgUrl: 'assets/images/avatars/avatar5.png',
+      imgUrl: 'assets/images/avatars/avatar1.png',
     ),
   ];
 
